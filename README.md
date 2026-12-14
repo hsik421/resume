@@ -22,6 +22,10 @@
 - 포인트모바일 PDA의 바코드 스캔 결과를 앱의 입출고 업무 흐름에 연동
 - PDA 앱에서 전송한 입출고 요청을 처리하는 백엔드 API 서버 개발
 
+### 출하상차 등록 화면
+
+<img src="screenshot/cubespace/shipping-loading-1.png" alt="출하상차 등록 화면 1" width="180"> <img src="screenshot/cubespace/shipping-loading-2.png" alt="출하상차 등록 화면 2" width="180"> <img src="screenshot/cubespace/shipping-loading-3.png" alt="출하상차 등록 화면 3" width="180">
+
 ***
 
 # GIT - 프리랜서
